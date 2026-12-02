@@ -7,7 +7,7 @@ Template em **Python (Amaranth HDL)** para descrever lógica digital, gerar Veri
 - `executar_fpga.py` — fluxo completo em um único script (gera o Verilog em `build/`, cria `.qsf`/`.qpf`, localiza o Quartus e o USB-Blaster, compila e grava o `.sof`)
 - `main.py` — script alternativo que gera `top.v`, `top.qsf` e `top.qpf` na raiz do projeto
 - `build_and_program.py` — executa `main.py`, compila e grava usando `quartus_sh` e `quartus_pgm` do `PATH`
-- `requirements.txt` — dependência Python (`amaranth`)
+- `requirements.txt` — versões do Amaranth e do backend Yosys usadas para gerar o Verilog
 
 ## Pré-requisitos
 
@@ -26,7 +26,9 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-3. Execute o fluxo integrado (recomendado):
+3. Para verificar a instalação sem conectar a placa, execute `python main.py` e confira os arquivos `top.v`, `top.qsf` e `top.qpf`.
+
+4. Execute o fluxo integrado (recomendado):
 
 ```powershell
 python executar_fpga.py

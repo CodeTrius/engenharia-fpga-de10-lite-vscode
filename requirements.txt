@@ -1,1 +1,2 @@
-amaranth
+amaranth==0.5.10
+amaranth-yosys==0.40.0.0.post103
